@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio 5 Tahun Mendatang</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+       
+        header {
+            background-color: #3b82f6; 
+            color: white;
+            text-align: center;
+            padding: 55px 20px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+        }
+
+       
+        .wrapper {
+            display: flex;
+            flex: 1;
+        }
+
+       
+        .sidebar {
+            background-color: #eab308; 
+            width: 25%;
+            padding: 40px 30px;
+        }
+
+        .sidebar ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .sidebar ul li {
+            margin-bottom: 18px;
+            color: #000;
+        }
+
+        .sidebar ul li a {
+            color: #000;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.05rem;
+            cursor: pointer;
+        }
+
+        .sidebar ul li a:hover, .sidebar ul li a.active {
+            text-decoration: underline;
+        }
+
+       
+        .content-area {
+            background-color: #78350f; 
+            color: white;
+            width: 75%;
+            padding: 45px 50px;
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+       
+        .tab-content.active {
+            display: block;
+        }
+
+        .content-area h2 {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+
+        .content-area p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 22px;
+            text-align: justify;
+        }
+        
+        .content-area ul {
+            padding-left: 20px;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        .content-area ul li {
+            margin-bottom: 10px;
+        }
+
+        
+        footer {
+            background-color: #0f766e; 
+            color: white;
+            text-align: center;
+            padding: 20px 10px;
+            font-size: 1.15rem;
+            font-style: italic;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .wrapper {
+                flex-direction: column;
+            }
+            .sidebar, .content-area {
+                width: 100%;
+            }
+            .sidebar {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+       
+    <div class="container">
+ 
+        <div class="banner">
+            <div>
+                <h1>📚PORTOFOLIO Febi Yunitasari</h1>
+                <P>WELCOME to my Portofolio</P>
+                <p>🚀Dream Big, Code Smart, Stay Grateful 🌷</p>
+                
+            </div>
+        </div>
+    </header>
+
+    <div class="wrapper">
+        
+        <nav class="sidebar">
+            <ul>
+                <li><a onclick="openTab(event, 'profil')" id="defaultOpen" class="tab-link">Profil</a></li>
+                <li><a onclick="openTab(event, 'pendidikan')" class="tab-link">Riwayat Pendidikan</a></li>
+                <li><a onclick="openTab(event, 'organisasi')" class="tab-link">Riwayat Organisasi</a></li>
+                <li><a onclick="openTab(event, 'pekerjaan')" class="tab-link">Riwayat Pekerjaan</a></li>
+                <li><a onclick="openTab(event, 'karya')" class="tab-link">Karya Tulis / Produk</a></li>
+            </ul>
+        </nav>
+
+        <main class="content-area">
+            
+            <div id="profil" class="tab-content">
+                <h2>Portofolio Saya 5 Tahun Mendatang</h2>
+                <p>Nama saya: Pebi Yunita Sari.Pada tahun 2031, saya telah menyelesaikan pendidikan sarjana dan memiliki pekerjaan yang sesuai dengan bidang yang saya pelajari. 
+                    Selama lima tahun terakhir, saya terus mengembangkan kemampuan, mengikuti berbagai pelatihan, dan menambah pengalaman agar dapat bersaing di dunia kerja. 
+                    Saya juga aktif berkontribusi di lingkungan masyarakat melalui berbagai kegiatan sosial dan pendidikan.</p>
+                <p>Selain berkarier, saya berusaha menjadi pribadi yang mandiri, bertanggung jawab, dan bermanfaat bagi keluarga maupun masyarakat.
+                     Saya memiliki kondisi ekonomi yang lebih baik, mampu membantu orang tua, serta terus meningkatkan kualitas diri dalam bidang akademik, profesional, dan spiritual. 
+                     Saya berharap dapat mencapai kesuksesan yang bermanfaat bagi banyak orang di masa depan.</p>
+                <p>Pada lima tahun yang akan datang, saya berencana menghasilkan beberapa karya tulis ilmiah di bidang pendidikan dan teknologi informasi. Karya tulis tersebut akan membahas pemanfaatan sistem informasi, perkembangan teknologi digital, serta pengaruhnya terhadap dunia pendidikan dan masyarakat. Melalui karya tulis tersebut,
+                     saya berharap dapat memberikan kontribusi berupa gagasan dan solusi yang bermanfaat bagi perkembangan ilmu pengetahuan.</p>
+            </div>
+
+            <div id="pendidikan" class="tab-content">
+                <h2>Riwayat Pendidikan</h2>
+                    <p>SD Negeri 89</p>
+                    <p>Pondok Pesantren Modern Al-Makkiyah> </p>
+                    <p>SMA Negeri 13 Tebo</p>
+                    <p>S1 Sistem Informasi uin sts jambi</p>
+                   
+            </div>
+
+            <div id="organisasi" class="tab-content">
+                <h2>Riwayat Organisasi</h2>
+                <p>Pengalaman kerja bisa lebih mengetahui banyak hal:</p>
+                <ul>
+                    <li><strong>Himpunan Mahasiswa Sistem Informasi (HIMASI)</strong><br>Anggota aktif dalam divisi pengembangan bakat dan riset teknologi.</li>
+                    <li><strong>Komunitas Teknologi & Digital Kampus</strong><br>Terlibat dalam pelaksanaan workshop internal seputar database dan jaringan.</li>
+                </ul>
+            </div>
+
+            <div id="pekerjaan" class="tab-content">
+                <h2>Riwayat Pekerjaan</h2>
+                <ul>
+                    <li><strong>Staf sosial dan pembayaran masyaraka</strong></li>
+                     <li><strong>Staf kependudukan dan Lingkungan</strong></li>
+                      <li><strong>koordinator Program</strong></li>
+                       <li><strong>Staf HRD/kepegawaian</strong></li>
+                        
+                </ul>
+            </div>
+
+            <div id="karya" class="tab-content">
+                <h2>Karya Tulis / Produk</h2>
+                <p>bismillah lima tahun mendatang</p>
+                <ul>
+                    <li><strong>Dampak kontek digital terhadap Nilai dan Norma sosial di galangan generasi muda </strong></li>
+                    <li><strong>Tentang dan peran keluarga dalam membentuk karakter Anak di Era Modern </strong><br></li>
+                    <li><strong>Upaya Pelestarian Budaya Lokal di Tengah Arus Global </strong><br></li>
+                    <li><strong>penulis novel</strong><br>menulis dan mengembangkan karya tulis sebagai sarana untuk menyalurkan kreatifitas,memberikan pesan inspirasi, motivasi, dan meningkatkan kemampuan literasi membaca</li>
+                </ul>
+            </div>
+
+        </main> 
+    </div>
+
+    <footer>
+        "Berusaha, berdoa, dan pantang menyerah untuk meraih masa depan yang lebih baik."
+    </foote"r>
+
+    <script>
+        function openTab(evt, tabId) {
+            var i, tabcontent, tablinks;
+            
+            // Menyembunyikan seluruh isi tab content
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+
+          
+            tablinks = document.getElementsByClassName("tab-link");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+
+           
+            document.getElementById(tabId).classList.add("active");
+            if (evt) {
+                evt.currentTarget.classList.add("active");
+            }
+        }
+
+        document.getElementById("defaultOpen").click();
+    </script>
+
+</body>
+</html>
